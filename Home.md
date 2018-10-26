@@ -92,13 +92,14 @@ man pages.
 This system depends on other libraries. Two definite requirements are libmgec
 and libmgesystutils. They can be found here:-
 
-	https://github.com/m-grant-prg/libmgec.git
-	https://github.com/m-grant-prg/libmgesysutils.git
+* https://github.com/m-grant-prg/libmgec.git
+* https://github.com/m-grant-prg/libmgesysutils.git
 
 Any other dependencies not installed on your system will be identified by the
 configure script. Any of these produced by this author can be found in a
 repository located here:-
-https://github.com/m-grant-prg
+
+* https://github.com/m-grant-prg
 
 N.B.
 ----
@@ -120,7 +121,7 @@ a git environment. This manifests itself in 3 places:-
 a) ... Download either the source or distribution tarball (the .tar.gz file)
 	from:-
 
-	https://github.com/m-grant-prg/swoc/releases
+* https://github.com/m-grant-prg/swoc/releases
 
 b) ... Extract the tarball preserving the directory structure.
 
@@ -153,7 +154,7 @@ easily install, update and remove the packages.
 
 To view the details of this PPA please follow the link below:-
 
-	https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
+* https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
 
 To add this PPA to your system please type the following:-
 
