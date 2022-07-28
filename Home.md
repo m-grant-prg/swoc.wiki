@@ -101,6 +101,8 @@ repository located here:-
 
 * https://github.com/m-grant-prg
 
+The Doxygen documentation can be viewed online at https://m-grant-prg.github.io/swoc/
+
 N.B.
 ----
 At a source modification / development level, this project expects to reside in
